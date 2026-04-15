@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Workshop Registration - Payment</title>
+</head>
+<body bgcolor="lightblue">
+<h2 align="center">Payment Details</h2>
+<form>
+<fieldset>
+<legend><b>Payment Method</b></legend>
+<input type="radio" name="payment" id="card" checked>
+<label for="card">Credit Card</label>
+<input type="radio" name="payment" id="netbanking">
+<label for="netbanking">Net Banking</label>
+<br><br>
+<div>
+<h4>Credit Card Details</h4>
+<label>Card Number:</label><br>
+<input type="text"><br><br>
+<label>Expiry Date:</label><br>
+<input type="month"><br><br>
+<label>CVV:</label><br>
+<input type="password"><br><br>
+</div>
+<div>
+<h4>Net Banking Details</h4>
+<label>Select Bank:</label><br>
+<select>
+<option>SBI</option>
+<option>HDFC</option>
+<option>ICICI</option>
+<option>Axis</option>
+</select><br><br>
+<label>Account Number:</label><br>
+<input type="text"><br><br>
+</div>
+</fieldset>
+<br>
+<center>
+<input type="submit" value="Register & Pay">
+<br><br>
+<a href="t.html">
+<button type="button">Back to Personal Info</button>
+</a>
+</center>
+</form>
+</body>
+</html>
